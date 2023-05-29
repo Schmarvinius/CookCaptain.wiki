@@ -5,3 +5,4 @@ By sending a delete request with a Json which contains the recipeId to http://lo
 "recipeID" : "64712b2e84e0168012bbb5be"
 }
 }}}
+In the Future you also have to had your UserID to verify but for now this is enough :)
