@@ -1,0 +1,7 @@
+By sending a delete request with a Json which contains the recipeId to http://localhost:3000/api/deleteRecipe you can now delete the recipe with this id. An example here: 
+
+{{{
+{
+"recipeID" : "64712b2e84e0168012bbb5be"
+}
+}}}
