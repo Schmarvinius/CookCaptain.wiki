@@ -10,14 +10,14 @@ Also the steps and ingredients are Arrays with Objects for Example an ingredient
 Here is some example of an recipe-Json the values are the type of the variable : 
 
 
-    "name" : "Rezept für Kuchen",
-    "description": "hi",
+    "name" : "String",
+    "description": "String",
     "ingredients": [{
-        "name" : "asd",
+        "name" : "String",
         "amount" : "String"
         },
         {
-        "name" : "asd",
+        "name" : "String",
         "amount" : "String"
         }
     ],
@@ -25,4 +25,4 @@ Here is some example of an recipe-Json the values are the type of the variable :
     "step" : "String",
     "instruction" : "String"
     }],
-  "author": "yannis.e.moser@gmail.com"
+  "author": "String"
