@@ -1,0 +1,10 @@
+By sending a Json to {{{http://localhost:3000/api/updateRecipe/update}}} it will update the Recipe. 
+You have to send the ID of the recipe and the parameter which you want to update.
+An Example of an JSON:
+{{{
+{
+    "recipeID" : "64723a797ef25b980114475a",
+    "name" : "name",
+    "description" : "name"
+}
+}}}
