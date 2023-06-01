@@ -1,2 +1,2 @@
 1. terminal -> open clientside
-2. run: npm start run
+2. run: npm run start
