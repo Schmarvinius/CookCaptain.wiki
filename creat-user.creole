@@ -1,0 +1,12 @@
+/api/user/
+
+post request
+{{{
+body: {
+ "name": String,
+ "password": String,
+ "email": String,
+ "likedRecipes": [String] -> empty when creating user
+ "createdRecipes": [String] -> empty when creating user
+}
+}}}
